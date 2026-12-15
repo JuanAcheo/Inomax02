@@ -7,6 +7,7 @@
   · vista: hacia dónde mira la cámara al entrar { yaw, pitch } en grados.
   · ir:    marcadores de navegación  { yaw, pitch, a: "id del espacio de destino" }
   · info:  marcadores de información { yaw, pitch, titulo, texto }
+  · comparar: (opcional) otro panorama del mismo espacio para verlo al lado { panorama, actual, nuevo }
 
   Para saber el yaw/pitch de un punto: abrí la presentación, mantené SHIFT y hacé click
   sobre el panorama. Aparece abajo con los valores y se copia al portapapeles.
@@ -28,6 +29,8 @@ window.INOMAX = {
     /* ---------- PLANTA ALTA ---------- */
     { id: 'pa-showroom', planta: 'alta', nombre: 'Showroom', panorama: '' },
     { id: 'pa-sala-reuniones', planta: 'alta', nombre: 'Sala de reuniones', panorama: 'pa-sala-reuniones',
+      /* Comparación de calidad: se abre con el botón "Comparar calidad" */
+      comparar: { panorama: 'pa-sala-reuniones-8k', actual: 'Actual · 4096 px', nuevo: 'Nuevo · 8192 px' },
       vista: { yaw: -40, pitch: -4 },
       ir: [
         { yaw: -90.6, pitch: -9, a: 'pa-sala-trabajo' }
