@@ -63,7 +63,35 @@ window.INOMAX = {
       ]
     },
     { id: 'pa-oficina-02', planta: 'alta', nombre: 'Oficina 02', panorama: '' },
-    { id: 'pa-banos',      planta: 'alta', nombre: 'Baños',      panorama: '' },
-    { id: 'pa-comedor',    planta: 'alta', nombre: 'Comedor',    panorama: '' }
+    { id: 'pa-pasillo-comedor', planta: 'alta', nombre: 'Pasillo comedor', panorama: 'pa-pasillo-comedor',
+      vista: { yaw: 0, pitch: -4 },
+      ir: [
+        { yaw: -1, pitch: -8, a: 'pa-banos' },
+        { yaw: 88, pitch: -5, a: 'pa-comedor' },
+        { yaw: -88, pitch: -5, a: 'pa-sala-trabajo' }
+      ],
+      info: []
+    },
+    { id: 'pa-banos', planta: 'alta', nombre: 'Baños', panorama: 'pa-banos',
+      vista: { yaw: 5, pitch: -15 },
+      ir: [
+        { yaw: -95, pitch: -8, a: 'pa-pasillo-comedor' }
+      ],
+      info: [
+        { yaw: -40, pitch: -40, titulo: 'Bacha suspendida', texto: 'Bacha de loza con grifería de pared. Modelo y proveedor: a completar.' },
+        { yaw: 85, pitch: -30, titulo: 'Revestimiento granítico', texto: 'Zócalo alto de piedra granítica con buña negra. Material y proveedor: a completar.' }
+      ]
+    },
+    { id: 'pa-comedor', planta: 'alta', nombre: 'Comedor', panorama: 'pa-comedor',
+      vista: { yaw: 0, pitch: -4 },
+      ir: [
+        { yaw: -32, pitch: -5, a: 'pa-pasillo-comedor' }
+      ],
+      info: [
+        { yaw: -8, pitch: -17, titulo: 'Isla de cocina', texto: 'Isla y muebles de cocina en terracota con iluminación bajo alacena. Material y proveedor: a completar.' },
+        { yaw: 92, pitch: -16, titulo: 'Barra con lámparas', texto: 'Barra curva con sillas altas y lámparas de mesa. Modelo y proveedor: a completar.' },
+        { yaw: -54, pitch: 50, titulo: 'Cielorraso abovedado', texto: 'Bóvedas con nervios y rieles de luz. Material y terminación: a completar.' }
+      ]
+    }
   ]
 };
