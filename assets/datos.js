@@ -32,7 +32,6 @@ window.INOMAX = {
         { yaw: -20, pitch: 42, titulo: "Cielorraso abovedado", texto: "Bóvedas con nervios y luz perimetral. Material y terminación: a completar." }
       ]
     },
-    { id: "pb-recepcion", planta: "baja", nombre: "Recepción", panorama: "" },
     { id: "pb-banos", planta: "baja", nombre: "Baño hombres", panorama: "pb-banos",
       vista: { yaw: 55, pitch: -15 },
       ir: [
