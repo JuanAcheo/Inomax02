@@ -8,6 +8,7 @@
   · vista: hacia dónde mira la cámara al entrar { yaw, pitch } en grados.
   · ir:    marcadores de navegación  { yaw, pitch, a: "id del espacio de destino" }
   · info:  marcadores de información { yaw, pitch, titulo, texto }
+  · galeria: (opcional) imágenes o videos que se abren con el botón "Galería" ["assets/galeria/foto.jpg", ...]
 */
 window.INOMAX = {
   proyecto: "Inomax",
@@ -64,6 +65,7 @@ window.INOMAX = {
     },
     /* ---------- PLANTA ALTA ---------- */
     { id: "pa-showroom", planta: "alta", nombre: "Showroom", panorama: "pa-showroom",
+      galeria: ["assets/galeria/showroom-03.jpg", "assets/galeria/showroom-04.jpg", "assets/portada.mp4"],
       vista: { yaw: 75, pitch: -5 },
       ir: [
         { yaw: -165, pitch: -12, a: "pa-sala-reuniones" },
@@ -77,6 +79,7 @@ window.INOMAX = {
       ]
     },
     { id: "pa-sala-reuniones", planta: "alta", nombre: "Sala de reuniones", panorama: "pa-sala-reuniones",
+      galeria: ["assets/galeria/sr_001.jpg", "assets/galeria/sr_002.jpg", "assets/galeria/sr_003.jpg", "assets/galeria/sr_004.jpg", "assets/galeria/sr_005.jpg"],
       vista: { yaw: 5, pitch: -8 },
       ir: [
         { yaw: -95, pitch: -8, a: "pa-sala-trabajo" },
