@@ -62,6 +62,9 @@ a{color:inherit;text-decoration:none}
 #hero{position:fixed;inset:0;z-index:5;overflow:hidden;background:radial-gradient(120% 90% at 70% 10%,#1a1a1a,#050505 70%);transition:opacity 1.1s ease,visibility 1.1s}
 #hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:blur(22px) brightness(.85);transform:scale(1.1);transition:filter 2s ease,transform 2.4s cubic-bezier(.2,.7,.2,1)}
 html.ready #hero>img{filter:brightness(.85);transform:none}
+#hero>video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:brightness(.8);transform:scale(1.06);opacity:0;transition:transform 2.4s cubic-bezier(.2,.7,.2,1),opacity 1.2s ease}
+html.ready #hero>video{transform:none;opacity:1}
+#hero .shade{background:linear-gradient(to top,rgba(0,0,0,.7),rgba(0,0,0,0) 55%),linear-gradient(to right,rgba(0,0,0,.45),rgba(0,0,0,0) 60%),linear-gradient(to bottom,rgba(0,0,0,.35),rgba(0,0,0,0) 22%)}
 #hero.gone{opacity:0;visibility:hidden}
 #hero.gone>img{transform:scale(1.08);transition:transform 1.2s ease}
 .shade{position:absolute;inset:0;pointer-events:none;background:linear-gradient(to top,rgba(0,0,0,.62),rgba(0,0,0,0) 48%),linear-gradient(to bottom,rgba(0,0,0,.35),rgba(0,0,0,0) 22%)}
@@ -203,6 +206,7 @@ html.editing #ed{display:block}
 
 <section id="hero" aria-label="Portada">
  <img src="assets/portada.jpg" alt="">
+ <video id="heroV" src="assets/portada.mp4" poster="assets/portada.jpg" autoplay muted loop playsinline preload="auto" aria-hidden="true"></video>
  <div class="shade"></div>
  <div class="foot"><div class="cap"><span class="eyebrow" id="heb"></span><h1 class="pname"></h1>
   <div class="acts"><button class="pill solid" data-next>Recorrer el proyecto</button><button class="pill round" data-next aria-label="Ver espacios"><svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 2v11M3 9l5 5 5-5"/></svg></button></div></div></div>
@@ -288,7 +292,9 @@ let idx=0;
 function update(){$$('#ticks [data-go]').forEach(b=>b.classList.toggle('on',+b.dataset.go===idx));$$('#menu [data-go]').forEach(b=>b.classList.toggle('on',+b.dataset.go===idx))}
 let hinted=false;
 function show(n){n=(n+E.length+1)%(E.length+1);if(n===idx&&n!==0&&V)return;idx=n;update();closeInfo();
- if(n===0){$('#hero').classList.remove('gone');return}
+ const hv=$('#heroV');
+ if(n===0){$('#hero').classList.remove('gone');if(hv)hv.play().catch(()=>{});return}
+ if(hv)setTimeout(()=>hv.pause(),1100);
  $('#hero').classList.add('gone');
  const e=E[n-1],ord=E.filter(x=>x.planta===e.planta),k=ord.indexOf(e)+1;
  $('#idx').textContent=`${PL[e.planta].nombre} · ${String(k).padStart(2,'0')} / ${String(ord.length).padStart(2,'0')}`;
