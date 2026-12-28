@@ -78,7 +78,7 @@ window.INOMAX = {
       ]
     },
     { id: "pa-sala-reuniones", planta: "alta", nombre: "Sala de reuniones", panorama: "pa-sala-reuniones",
-      galeria: ["assets/galeria/sr_001.jpg", "assets/galeria/sr_002.jpg", "assets/galeria/sr_003.jpg", "assets/galeria/sr_004.jpg", "assets/galeria/sr_005.jpg", "assets/galeria/sr_ant_01.jpg", "assets/galeria/sr_ant_02.jpg", "assets/galeria/sr_ant_03.jpg", "assets/galeria/sr_ant_04.jpg", "assets/galeria/sr_ant_05.jpg"],
+      galeria: ["assets/galeria/sr_ant_01.jpg", "assets/galeria/sr_ant_02.jpg", "assets/galeria/sr_ant_03.jpg", "assets/galeria/sr_ant_04.jpg", "assets/galeria/sr_ant_05.jpg"],
       vista: { yaw: 5, pitch: -8 },
       ir: [
         { yaw: -95, pitch: -8, a: "pa-sala-trabajo" },
