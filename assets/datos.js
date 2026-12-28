@@ -59,7 +59,7 @@ window.INOMAX = {
         { yaw: -170, pitch: -10, a: "pb-showroom" }
       ],
       info: [
-        { yaw: -70, pitch: -5, titulo: "Lockers", texto: "Módulos de madera clara con cerradura electrónica. Material y proveedor: a completar." }
+        { yaw: -70, pitch: -5, titulo: "Lockers", texto: "Módulos de madera con cerradura electrónica. Material y proveedor: a completar." }
       ]
     },
     /* ---------- PLANTA ALTA ---------- */
@@ -78,7 +78,7 @@ window.INOMAX = {
       ]
     },
     { id: "pa-sala-reuniones", planta: "alta", nombre: "Sala de reuniones", panorama: "pa-sala-reuniones",
-      galeria: ["assets/galeria/sr_001.jpg", "assets/galeria/sr_002.jpg", "assets/galeria/sr_003.jpg", "assets/galeria/sr_004.jpg", "assets/galeria/sr_005.jpg"],
+      galeria: ["assets/galeria/sr_ant_01.jpg", "assets/galeria/sr_ant_02.jpg", "assets/galeria/sr_ant_03.jpg", "assets/galeria/sr_ant_04.jpg", "assets/galeria/sr_ant_05.jpg"],
       vista: { yaw: 5, pitch: -8 },
       ir: [
         { yaw: -95, pitch: -8, a: "pa-sala-trabajo" },
@@ -163,8 +163,8 @@ window.INOMAX = {
       ],
       info: [
         { yaw: -8, pitch: -18, titulo: "Isla de cocina", texto: "Isla y muebles de cocina en terracota con iluminación bajo alacena. Material y proveedor: a completar." },
-        { yaw: 75, pitch: -22, titulo: "Barra con lámparas", texto: "Barra curva con sillas altas y lámparas de mesa. Modelo y proveedor: a completar." },
-        { yaw: -90, pitch: 45, titulo: "Cielorraso abovedado", texto: "Bóvedas con nervios y rieles de luz. Material y terminación: a completar." }
+        { yaw: 75, pitch: -22, titulo: "Barra", texto: "Barra curva de madera con sillas altas y lámparas colgantes. Modelo y proveedor: a completar." },
+        { yaw: -90, pitch: 45, titulo: "Cielorraso", texto: "Cielorraso liso. Material y terminación: a completar." }
       ]
     }
   ]
