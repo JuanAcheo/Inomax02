@@ -163,8 +163,8 @@ window.INOMAX = {
       ],
       info: [
         { yaw: -8, pitch: -18, titulo: "Isla de cocina", texto: "Isla y muebles de cocina en terracota con iluminación bajo alacena. Material y proveedor: a completar." },
-        { yaw: 75, pitch: -22, titulo: "Barra con lámparas", texto: "Barra curva con sillas altas y lámparas de mesa. Modelo y proveedor: a completar." },
-        { yaw: -90, pitch: 45, titulo: "Cielorraso abovedado", texto: "Bóvedas con nervios y rieles de luz. Material y terminación: a completar." }
+        { yaw: 75, pitch: -22, titulo: "Barra", texto: "Barra curva de madera con sillas altas y lámparas colgantes. Modelo y proveedor: a completar." },
+        { yaw: -90, pitch: 45, titulo: "Cielorraso", texto: "Cielorraso liso. Material y terminación: a completar." }
       ]
     }
   ]
