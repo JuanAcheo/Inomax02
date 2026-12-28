@@ -59,7 +59,7 @@ window.INOMAX = {
         { yaw: -170, pitch: -10, a: "pb-showroom" }
       ],
       info: [
-        { yaw: -70, pitch: -5, titulo: "Lockers", texto: "Módulos de madera clara con cerradura electrónica. Material y proveedor: a completar." }
+        { yaw: -70, pitch: -5, titulo: "Lockers", texto: "Módulos de madera con cerradura electrónica. Material y proveedor: a completar." }
       ]
     },
     /* ---------- PLANTA ALTA ---------- */
